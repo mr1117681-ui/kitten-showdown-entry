@@ -1,0 +1,6 @@
+node_modules/
+output/
+*.png
+!entry.png
+test-*.png
+screenshots/
